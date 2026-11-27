@@ -486,5 +486,20 @@ const GAMES = [
     "image": "images/enclosehorse.png",
     "color": "#A4133C",
     "symbol": "EH"
+  },
+  {
+    "id": "fevkaladle",
+    "name": "Fevkaladle",
+    "categories": [
+      "general",
+      "guess"
+    ],
+    "languages": [
+      "tr"
+    ],
+    "url": "https://fevkaladle.com/",
+    "image": "images/fevkaladle.png",
+    "color": "#A4133C",
+    "symbol": "FV"
   }
 ];
