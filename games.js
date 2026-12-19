@@ -502,4 +502,19 @@ const GAMES = [
     "color": "#A4133C",
     "symbol": "FV"
   }
+  {
+    "id": "geographido",
+    "name": "Geographido",
+    "categories": [
+      "general",
+      "guess"
+    ],
+    "languages": [
+      "en"
+    ],
+    "url": "https://geographido.com/",
+    "image": "images/geographido.png",
+    "color": "#A4133C",
+    "symbol": "GG"
+  }
 ];
