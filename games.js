@@ -501,7 +501,7 @@ const GAMES = [
     "image": "images/fevkaladle.png",
     "color": "#A4133C",
     "symbol": "FV"
-  }
+  },
   {
     "id": "geographido",
     "name": "Geographido",
